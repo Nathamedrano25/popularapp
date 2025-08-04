@@ -1,0 +1,151 @@
+body {
+    min-height: 100vh;
+    margin: 0;
+    background: linear-gradient(120deg, #708090 0%, #FAF3E0 100%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    overflow-x: hidden;
+    position: relative;
+}
+
+/* Fondo animado de estrellas doradas */
+.stars-bg {
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    overflow: hidden;
+}
+.star {
+    position: absolute;
+    color: #FFD700;
+    font-size: 2.5rem;
+    opacity: 0.7;
+    animation: twinkle 2.5s infinite alternate, floatStar 18s linear infinite;
+}
+@keyframes twinkle {
+    0%, 100% { opacity: 0.7; transform: scale(1);}
+    50% { opacity: 1; transform: scale(1.2);}
+}
+@keyframes floatStar {
+    0% { transform: translateY(0);}
+    100% { transform: translateY(-100vh);}
+}
+
+h1 {
+    color: #708090;
+    margin-top: 80px;
+    margin-bottom: 30px;
+    font-size: 2.3rem;
+    text-align: center;
+    letter-spacing: 1px;
+    font-weight: 700;
+    text-shadow: 0 2px 12px #FFD70044;
+    z-index: 1;
+}
+
+#usuarios {
+    background: rgba(250,243,224,0.98);
+    border-radius: 18px;
+    box-shadow: 0 8px 32px 0 rgba(112, 128, 144, 0.18);
+    padding: 36px 24px 24px 24px;
+    max-width: 700px;
+    width: 100%;
+    margin: 0 auto 40px auto;
+    z-index: 1;
+    position: relative;
+    animation: popIn 1s cubic-bezier(.68,-0.55,.27,1.55);
+}
+
+@keyframes popIn {
+    0% { transform: scale(0.7) rotate(-5deg); opacity: 0; }
+    100% { transform: scale(1) rotate(0); opacity: 1; }
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: transparent;
+}
+th, td {
+    padding: 12px 10px;
+    text-align: center;
+    font-size: 1.08rem;
+}
+th {
+    background: #708090;
+    color: #FAF3E0;
+    border-bottom: 2.5px solid #FFD700;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+tr {
+    transition: background 0.2s;
+}
+tr:hover {
+    background: #FFD70022;
+}
+td {
+    border-bottom: 1.5px solid #eee;
+    color: #708090;
+    position: relative;
+}
+
+/* Popularidad: colores y emojis */
+.categoria-alta {
+    color: #FFD700;
+    font-weight: bold;
+    animation: popStar 1.2s infinite alternate;
+}
+.categoria-media {
+    color: #ffb300;
+    font-weight: bold;
+    animation: popStar 1.5s infinite alternate;
+}
+.categoria-baja {
+    color: #708090;
+    font-weight: bold;
+    opacity: 0.8;
+}
+@keyframes popStar {
+    0% { transform: scale(1) rotate(-2deg); }
+    100% { transform: scale(1.13) rotate(4deg); }
+}
+
+/* Botón de like */
+button {
+    background: linear-gradient(90deg, #FFD700 0%, #FAF3E0 100%);
+    color: #708090;
+    border: none;
+    border-radius: 8px;
+    padding: 6px 16px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 2px 8px #FFD70033;
+    transition: background 0.3s, transform 0.2s;
+    margin-left: 6px;
+    margin-right: 2px;
+    position: relative;
+    z-index: 1;
+}
+button:hover {
+    background: linear-gradient(90deg, #FAF3E0 0%, #FFD700 100%);
+    transform: scale(1.08) rotate(-5deg);
+}
+
+@media (max-width: 700px) {
+    #usuarios {
+        padding: 12px 2px 8px 2px;
+        max-width: 99vw;
+    }
+    h1 {
+        font-size: 1.2rem;
+    }
+    th, td {
+        font-size: 0.98rem;
+        padding: 7px 2px;
+    }
+}

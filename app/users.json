@@ -1,0 +1,66 @@
+[
+  {
+    "user": "admin",
+    "email": "admin@gmail.com",
+    "password": "adminpass",
+    "role": "admin",
+    "likes": 0,
+    "category": "general"
+  },
+  {
+    "user": "usuario",
+    "email": "user@gmail.com",
+    "password": "userpass",
+    "role": "user",
+    "likes": 0,
+    "category": "general"
+  },
+  {
+    "user": "merli",
+    "email": "merli@gmail.com",
+    "password": "merlipass",
+    "role": "admin",
+    "likes": 0,
+    "category": "general"
+  },
+  {
+    "user": "isa",
+    "email": "isa@gmail.com",
+    "password": "isapass",
+    "role": "admin",
+    "likes": 0,
+    "category": "general"
+  },
+  {
+    "user": "natha",
+    "email": "nathaa@gmail.com",
+    "password": "natha",
+    "role": "user",
+    "likes": 0,
+    "category": "general"
+  },
+  {
+    "user": "izzam",
+    "email": "isala@gmail.com",
+    "password": "isañaa",
+    "role": "admin",
+    "likes": 0,
+    "category": "general"
+  },
+  {
+    "user": "gabiss",
+    "email": "gabi12@gmail.com",
+    "password": "juan123",
+    "role": "user",
+    "likes": 0,
+    "category": "general"
+  },
+  {
+    "user": "izza",
+    "email": "ssss@gmail.com",
+    "password": "izzalvvvvv",
+    "role": "user",
+    "likes": 0,
+    "category": "general"
+  }
+]
